@@ -3,13 +3,13 @@
   "patches": [
     {
       "code": 19,
-      "patch": 1,
-      "url": "https://hjsteven96.github.io/cheonma/patches/19-1.zip",
-      "size": 4001528,
-      "signature": "jPEDXoc1MsH4TxEKzoM1f8IVZVijG+wKxsQVE1lbeBA3iP12XwDONLcCxc8Ou0rf+gIhHgB3mIbee1U+7+JSh/cpyW5Huu25iO+2FjCVJfGRMy4HaNkXEcGJXRNfa66SN7/1A2dtw9eib18oXLvaeJm/56PkghbT5GNeyvx8+hTv7monYMGdDvQvlkxfFrSmWLAqzaMDGq59tAbUG0CDpQcLwoW6l/6W3HZkhNT5OrnfpqAbdr0+bBnzcJnwfDPxIWPXBJ+jr15ln+uNx8iv8a79A9tFM7+munlnB501hfM+fu+jQxg536NYURW665K4fISEv85UIHyhVEf+7ZfAK43aR4ozwusAQwjvNU8L8Hec7iC0i3XdVYo4vwQCZIKzmNMpOGOCLmVSZfy4+Z9V7DasN2ta16gaKj2zlwr1skSMeZZAfTBdwjN3NVF9KxRxr5P9wFJhF6ueIQtRMcSgqq1l5AOGErs+0gV6X2yXo/zuQfjfO25MmqlJQtOqxsSP",
+      "patch": 2,
+      "url": "https://hjsteven96.github.io/cheonma/patches/19-2.zip",
+      "size": 4001529,
+      "signature": "kmzRAH7etzud+mMee5B73in7XayYuZ03kTwSqYiC+fFjm7se8/zckogj0bk70uuV3Xpf+3jvPMVZVyTg0lCplij8WrJ3MJGKKzpCYsVRmRrbNbu7S0Xjlv5KlORDNJcRr3GQJAvZOidzjfQBQdHAf0wVKnCu7viIwN2kca8RKhsrF8vI+dpL8Ii2ba7RLj30aZmZPJ1gi1Efs0e9sansXNBM4FSDOhFzM14pxYx4KoLfloLhQAMy1PaekGTr1Zm5dGkEqmyxsLq4z61Pq0y+a3q1Unz4rdgfRYZOclyuQhPF4/DnLZDQYXPak/eEFz21Epk090eq4wVARyFoJ5BjX/6FK+kqtDXBLq0DhrTfMt2UMuh+Dj1oJA0jy67tLpdlMFSuxp5Hl7X4EGb2NqV5YN7eHTOnUOZRLT9An/czFYSCVt6pk58GxFOrx1TKG7hT7WoYu7iWxtAZfE+2xUnRjXZDwsXrC/CoukfV9xiMydDBTVG48Cq52++bqJXuBYSC",
       "note": {
-        "ko": "문구를 다듬었습니다",
-        "en": "Clearer texts"
+        "ko": "화산에 새 적이 나타납니다",
+        "en": "New foes arrive on Mount Hua"
       }
     }
   ]
