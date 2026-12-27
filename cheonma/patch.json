@@ -3,13 +3,13 @@
   "patches": [
     {
       "code": 19,
-      "patch": 2,
-      "url": "https://hjsteven96.github.io/cheonma/patches/19-2.zip",
-      "size": 4001529,
-      "signature": "kmzRAH7etzud+mMee5B73in7XayYuZ03kTwSqYiC+fFjm7se8/zckogj0bk70uuV3Xpf+3jvPMVZVyTg0lCplij8WrJ3MJGKKzpCYsVRmRrbNbu7S0Xjlv5KlORDNJcRr3GQJAvZOidzjfQBQdHAf0wVKnCu7viIwN2kca8RKhsrF8vI+dpL8Ii2ba7RLj30aZmZPJ1gi1Efs0e9sansXNBM4FSDOhFzM14pxYx4KoLfloLhQAMy1PaekGTr1Zm5dGkEqmyxsLq4z61Pq0y+a3q1Unz4rdgfRYZOclyuQhPF4/DnLZDQYXPak/eEFz21Epk090eq4wVARyFoJ5BjX/6FK+kqtDXBLq0DhrTfMt2UMuh+Dj1oJA0jy67tLpdlMFSuxp5Hl7X4EGb2NqV5YN7eHTOnUOZRLT9An/czFYSCVt6pk58GxFOrx1TKG7hT7WoYu7iWxtAZfE+2xUnRjXZDwsXrC/CoukfV9xiMydDBTVG48Cq52++bqJXuBYSC",
+      "patch": 3,
+      "url": "https://hjsteven96.github.io/cheonma/patches/19-3.zip",
+      "size": 4002567,
+      "signature": "CELibsit/+JGxrEwg7QAc1A1C+sT9PKTcJgEaMcbh/VloOc7klw4ew0RbC9zo7XKHbG8dxp761YNl4B6+jqWkPzdvcDplIiXmRCxOzsM1uKupK7MxqKkpaq4zU6CgK6Uxj0dK1cayKb2BLcP1nvI2RZtJr5wEqUxuE/jTaJqLkksAxKyQYOTj0txVwQustHTzT0zCr7+13T8+CvMYSnWaP+KD0Ip/oMHF/gDyCo0QNsih2dEaS8v+RjA84as4Qk8/hETC5G3EL64aM8Di5NE8tYiVDnPmjEVKtwRgD/qrjEChdpb6ARxHXl6MnSWiWn5EAmI6u3fLC5LeLMJMOolPv0nv6ZnnC/MYH2P6x6FFJQYREgGy2M4qlM+Q2ik1x24buUK2tTFXWG4lNZu/aveYGBbHbqq54Nbvc+bXGR17I4KWni7aqOBrXdP9k2KI07DYdkT+issO4DGjuTePn3eHOTdSPPoz+SeiozgcaZeqzDzqc8PuLtcKneHkgqHYsHx",
       "note": {
-        "ko": "화산에 새 적이 나타납니다",
-        "en": "New foes arrive on Mount Hua"
+        "ko": "이제 적이 앞에서도 몰려옵니다",
+        "en": "Foes now close in from ahead"
       }
     }
   ]
