@@ -11,6 +11,17 @@
         "ko": "이제 적이 앞에서도 몰려옵니다",
         "en": "Foes now close in from ahead"
       }
+    },
+    {
+      "code": 21,
+      "patch": 1,
+      "url": "https://hjsteven96.github.io/cheonma/patches/21-1.zip",
+      "size": 4005815,
+      "signature": "lfLXIZ6gWTTPzRkqpvAh0u1j5U6FqXlsZRPlWGXyIqQd9J8CzxXpZkiQHgIBIOJHvbprHP8INXqtiv3ogVIR5F3GF2TYco2bhmPLM2kt54Q675J9uh5am+fpqrwk1lOyAWcT5Slc8PvEdW88+xBzfOjRMEAHPDqKh/12VDm6MpeY9kPZfPh/cMaWOYn//N0uOgIJD1UdY+hfvkuy7cAneNW9WeIl60Yno0POa9Scqt9Mrq7KmabvubsUkAhKC4iomgg/gOHVxRC5s7Zc7DjGaCkvE0TBizJfKkkOfWEMIkG2fe/2OC3JxY2pGZNJ2ei0qYeLWHO6vxcXFlIE0rzrVSjPPf4yShVadA8iO0M/NLQjx14dWKdPZSYo5MuzogmzUpv+D5pqaTYeFQI8YrEiMstUUVPb3FXEVjsHH8ujBSWyGlH4ECXQIDY3nMG/EIvf9KTFkavq58zB62u3zA2dB6haV82u5wEer3RqAQIFhiR9S4DeSUh9aEr+RYa4ih46",
+      "note": {
+        "ko": "천마강림 · 오늘의 무공 비무 · 보스 마지막 일격",
+        "en": "Demon Descent, one-art duel, the last blow"
+      }
     }
   ]
 }
