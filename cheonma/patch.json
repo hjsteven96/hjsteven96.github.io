@@ -14,13 +14,13 @@
     },
     {
       "code": 21,
-      "patch": 2,
-      "url": "https://hjsteven96.github.io/cheonma/patches/21-2.zip",
-      "size": 4007430,
-      "signature": "RqBhrWE6EP2Bmv5GReE/4wKz4K+hv+jVND9Nq/dR4a1a5Q1iq5cEv+xVW9JIcMOCx+LEt1ZjIJZzLL1lWEZh3gffRCgnhIe9o+UVgsbKbCpxAVPxLUMvmkt/5J0NRjSReOH4wA8fHtXe/ia5iwMETGVqHqXX0mKXX9F1YqOF5Cq6WWphd5nyzuFxPTxO/0LXmkUYBr5yxJVDFTrONrq8vMIOKBrNBWLFmSyYnnOU1hkvvqmyLDqbDqf+VqonuqORbILFj/I1FPae+dwdUfr1dmgJAiOIMJSTGFnMmTUE/yaXvKz6Ps5rAUkX+0MTIn2VZbtHrC8G1Hic+2LmUBozKeCkTLtHubi8QjEadmhRGDvx3lX/zaOJCob3OLIZT1+Xc5+P8qDcd7rwD9ErJuGDzanc6NEunfpfXsCpoiOvhQl/GEtCY/Heyww1DAP+/Uy6JE0cPpWkChlm/DTy1pYU1L+M/lD8wdlQT8p5NEfh5C7Jqth6Pov6KegsInsA04Su",
+      "patch": 3,
+      "url": "https://hjsteven96.github.io/cheonma/patches/21-3.zip",
+      "size": 4013498,
+      "signature": "PVD7wXwYOSckFCPFm53RXLeBsn6BAN0bKg6bRlFuECZdjbJA1YDSwVBW0z5LWDlp3Lyu/UJ7zficOA6W70W2ActS1bqVyViHJYW6DSfVAksp9ZRpJB9OuBww7xwMX+60O2rGAItqU6Lxyq2MYlTs7RFHRo9m045gFBu+nsn5NKuWF3obcAGx+jMZ0bzFDlsjGe3kiFzNc8V+1D2zM1cCDKyiC0kxjKYA5wibCpp3BI0tePW+IQPKhevDko3sMLoXYz37fAMNCmoNLmeY6Z+AGeOsnKnmpArtB17I8JFmbobUttrASvpVKWdbcUB7Op7Mj7HFqZHA8V7mGdDsaqCDq4ZGXHsub1LyI8NMfIkwWTzTQjsbKvRprv506HMSChbJc0Wf07991NJ7LBnyOwvQC7UwDWkXLCVI6/8z1LJO1FYMJVVHU3xZjGGtgz8IychTNgq68ucxcyqJhhAoOY4HjpTihAN6HD6W6ARJSAoHMf5857c/fB/my1vpAudJqM1m",
       "note": {
-        "ko": "첫 보스가 더 빨리 나오고, 다시 도전할 힘을 드립니다",
-        "en": "The first boss comes sooner, and help for another try"
+        "ko": "상점을 새로 꾸미고, 카드 모두 받기와 더 강해진 무기를 더했습니다",
+        "en": "A new shop, take every card at once, and stronger weapons"
       }
     }
   ]
