@@ -14,13 +14,14 @@
     },
     {
       "code": 21,
-      "patch": 5,
-      "url": "https://hjsteven96.github.io/cheonma/patches/21-5.zip",
-      "size": 4015423,
-      "signature": "EawwRUdt3xg8V/LINa606LRk+pXcS7tCzhXZEZaAXQm6LqktLT0jvjHdMZUJLHYqLWfl9H7Uiascw2c9hLV1MCKrby1EvgHdswTnrj/HDf+g/GOmu2fkYJRh24m7KyXczwVPRm62l+wZRX4QFM+/n1IUHOLf7iHwEDyzQEUC+uP4zmPQiGJQkq8fDSUzRO8ZS1birer1gNmfOv+5enYXZmgpDQLuCLR+TzIaHc7OCFuHLgN9D6kag/jUOeQHEfnj6lTRE9SDY3yIZQS33rrIcrkH3lEEWuxsrNnRE79mDZL/nCiEub6nR3Y9LntAXoVuuCbitsX5EGiWs6WM/PBp4HBISunziogGB6h3buC1xpnhTKnfrDYmOF5fcDrI7Vwkpuv746RARPgFFkrDfQ3lUsaHeE8cXDFfhRR3vcAILohaZbRfEqzrMzzkX95K6+O/6kjYBLEQQ2dKXgDhgJxpZIxWdtBgF8Gm499tIFtxxe9sP3S3vrr4D+c2keaZ/0oL",
+      "patch": 6,
+      "url": "https://hjsteven96.github.io/cheonma/patches/21-6.zip",
+      "size": 4046931,
+      "signature": "AFH8XF0hpRrA/kAPNTBVNZ0PNpBDQxboGYNW/vKjGHgS2t0hnRW+9aaRlSpHaPE1gzmTJ6A+T7KqIEXBjL/fOO/eLw/Y5kWWtx0/JHwMa4Vp/l3J3sF3Srbkq+geSAVGWdSgoRklTmZPwE0ocHsSXFfVhMXnMh+UXV+wR91hoIQssoIRCBNFSJbn0EqFuU/qujsOQHuaTHYW5KVkxPC7nEX48jMFRevsh6XOdbpMAVcWUWKMZtKfRXmUYOooPgl3ywm1dhkwl13Cwo7Wpjv69CpE1PkIzxie0+3q/HJuPtGQGP1mX8naNQ+b430rPkem5wPzgzlMZ7yluZkaN4HlrLu1jAvzGcDT+OSSHwLwLPBdw5/30sDfpCntZ71h3MpYWN9YHBozxxhno8HDqHulqrrfMh7GPuYgfhnICt5FxpahM77+D9+Gfki4+BIlwoIhwp7uRSG3cS5v8DtGTD/W+uzgfHwzMObMX4kBI9Zp6mUIiJMJNH01stvCvy30uHyy",
       "note": {
-        "ko": "홈 화면의 상단바를 없애 그림이 넓게 보입니다. 엽전과 옥패는 오른쪽 위에 떠 있습니다.",
-        "en": "The home screen has no top bar now, so the painting fills it. Coins and jade float at the top right."
+        "ko": "대만어를 추가했습니다",
+        "en": "Traditional Chinese added",
+        "zh": "新增繁體中文"
       }
     }
   ]
