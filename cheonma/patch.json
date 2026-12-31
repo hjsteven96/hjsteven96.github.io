@@ -14,13 +14,13 @@
     },
     {
       "code": 21,
-      "patch": 4,
-      "url": "https://hjsteven96.github.io/cheonma/patches/21-4.zip",
-      "size": 4015735,
-      "signature": "ZK2pajnP/rnI+o9cZfOzYOZEBf+kEunOo7O2DDQkKvfY/pPz+NwhgOScsmw1/pvZ2tcKYIebEK/V1vS75hp1hMtkWTMiNgkdMLiGQHDOdFa8+zFd0yBUaUyntUpKfc1tXbkqFPQQDmJDaJpTzChDdZzfLwE316xEfrPJ7hQMNvAmbRnAbyzkJFJbMllQoEQvVQ9SgSmqF2MRBWJAyQam0aLfIOcqqA9mZEDQKLEOIIyA6+UeA0IcJJ1SMlDPTw8yL9US+6Gpnef8zSGmN5iM+w2DsEHX3yzYB6FkWVL0wwGHhTUsmcWRoUbxExo7igLFYcjgc5M+GnYDYopwSYyoPbsxcXAhFuAvcRzdzeTrqoHnQnnUQts1eKbQgb8iziZXJ9ZcIUyxK38nSU74HepSWx6tRHbNr1xzQFCU+vO7IBkQn1m04qV5GAXowaBLt3QrhT5O1c6gzWWVlQP444aNbxLFrE5u8d8BkIdqJXV10v6EsyEJ2qYs33sIPyYAdwFp",
+      "patch": 5,
+      "url": "https://hjsteven96.github.io/cheonma/patches/21-5.zip",
+      "size": 4015423,
+      "signature": "EawwRUdt3xg8V/LINa606LRk+pXcS7tCzhXZEZaAXQm6LqktLT0jvjHdMZUJLHYqLWfl9H7Uiascw2c9hLV1MCKrby1EvgHdswTnrj/HDf+g/GOmu2fkYJRh24m7KyXczwVPRm62l+wZRX4QFM+/n1IUHOLf7iHwEDyzQEUC+uP4zmPQiGJQkq8fDSUzRO8ZS1birer1gNmfOv+5enYXZmgpDQLuCLR+TzIaHc7OCFuHLgN9D6kag/jUOeQHEfnj6lTRE9SDY3yIZQS33rrIcrkH3lEEWuxsrNnRE79mDZL/nCiEub6nR3Y9LntAXoVuuCbitsX5EGiWs6WM/PBp4HBISunziogGB6h3buC1xpnhTKnfrDYmOF5fcDrI7Vwkpuv746RARPgFFkrDfQ3lUsaHeE8cXDFfhRR3vcAILohaZbRfEqzrMzzkX95K6+O/6kjYBLEQQ2dKXgDhgJxpZIxWdtBgF8Gm499tIFtxxe9sP3S3vrr4D+c2keaZ/0oL",
       "note": {
-        "ko": "검술을 엽전으로 강화할 수 있습니다. 강화할수록 피해가 오르고 다음 레벨이 열립니다. 일일 비무는 제5장 돌파 후 열립니다. 검술과 비급, 수련 화면이 보기 쉬워졌습니다.",
-        "en": "Forge your sword arts with coins for more damage and new levels. The Daily Duel now opens after Chapter 5. The Arts & Manuals and Training pages are easier to read."
+        "ko": "홈 화면의 상단바를 없애 그림이 넓게 보입니다. 엽전과 옥패는 오른쪽 위에 떠 있습니다.",
+        "en": "The home screen has no top bar now, so the painting fills it. Coins and jade float at the top right."
       }
     }
   ]
