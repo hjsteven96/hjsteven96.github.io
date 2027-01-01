@@ -23,6 +23,18 @@
         "en": "Added a short guide to your first training",
         "zh": "新增首次修煉引導"
       }
+    },
+    {
+      "code": 22,
+      "patch": 1,
+      "url": "https://hjsteven96.github.io/cheonma/patches/22-1.zip",
+      "size": 4051034,
+      "signature": "huDIfmw50LXrURHGmbBDRGh+h35IMt2ZtODnWhwJjVdsFP1u7oAB95W4ESX3QuOsY8EEywHqUx8p+no6un/wDCdM/e8zoYyy8fu0Y0grWOCurFXOVCrMDSE9JobO66bQoKjGmSdV0gEOcGCZvUd56EOcV0MTRdiPmlUgbWs5LER1YITG+S98hgH+vQqK96qnF5uKL29papOejVTaDD3SKEHx2Bfyrce4Nu96ww+sSROMy/Gh2bTTcTeg+rrTD2YWVXfuIMN3vXWgAHWKKLvoZv2ceXTXaas84nCCoe4N0GdB24gH7cBlnN5D2rVi63N6Uy8pYZ/m/yJFDDcEHfq0HEGpXF55kLK/XjosiLos9gbeNFNwitBEOvj32ehAPiCe+1dJo+fH+51rr0FlK86DbsZC0pNA0D6IyVSBLbHnqILCgM2fMoZy/P2AfNOnkxprbwPjs2CDgzBPsjMkqR1LFjoGHJtjsb5ftAb94F4JsbZl/OJkrRxVemi/2w6H+UOG",
+      "note": {
+        "ko": "수련 안내와 설산 난이도를 다듬었습니다",
+        "en": "Training guide and a smoother snow pass",
+        "zh": "新增修煉引導並調整雪山難度"
+      }
     }
   ]
 }
