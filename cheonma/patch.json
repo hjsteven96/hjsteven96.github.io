@@ -14,14 +14,14 @@
     },
     {
       "code": 21,
-      "patch": 7,
-      "url": "https://hjsteven96.github.io/cheonma/patches/21-7.zip",
-      "size": 4047568,
-      "signature": "KYUxvndkVi5q7jPM01AuTtPHCJ0heZanzkEf05fQUsaOF6Rd1+NIuDq73g7+kKbxedKdQyH2Lx2x4d123++3xLlFnfWn80PuihHBmKUKBMUTMdiPFfoICDZpfANV62f2K7rjcjhxLGMRS4cAQ13cOVbgEoLF/wv8+eJM1HlsrCQuwrjrxSyMEqYgRizCradH04eSjZbuXA15Ey0W42efg35qjsHDT1OzH26RgQXxOrYrig09l5AoKQNiNtK3X5fD9ph80cDM73l7CguZkZJrDOPR1r3YbZN/BOncXxZBgBuemtMqFLRmTnQm57P2I5q0Ng51wjATr5zqKtpBfkcRZ1z479HfsirCpPOo4DyplRcGKF6bIWf1O/MHR9QmUnULLkqe7f5vVxFa9AfwQqxjKd1iHIYuxTrGe20Rc1/uR1Ne0akwd67RwFRQ7LwXh5wIoKOwV8CQyxKd7JqAlQQZ022T3c2emRPBmkD5fFtvrNn6TBJeliu7b/1wBtLk/nxi",
+      "patch": 8,
+      "url": "https://hjsteven96.github.io/cheonma/patches/21-8.zip",
+      "size": 4050270,
+      "signature": "TsTnwAB1WzB95ZR0HK0/FRawNcFA49LJUmsrJ20ELntjJ0knkRC8RyFb92RMGTosLVjOmSGxOVU4opwlcOhpVwABoWztSJMHJROo1Wx6koVT1Ku/XmzMJ/TZGG8m6XUoDFuRMfrDjiAIVVzCUUJpmZHCkOT54pfyLdUf02IPVf5Q2jMS9gy9T7HK7PaIIcpxfpDL6ydvm6OcJkJtZ3oXB9ZMEGoD7waXsprtEyFaFV+AHzAM4ZuyqmAIWpZIT+XYFmsApXmE9UND2wQLHkyurOYDSu1oEUV/CrXgJDiDjjVZ5x3MgH5+ksozrbL1vJcYGjEZ59mEg6eGnXMgp3JEqciO2UDGT+bJa/Wa8bLe+VY6t8F87546NwnFCTY/Y43CfSRXJPU15krNjxXyO3qSbqjLrZ+zl9+NrUJCCkYPJfqyyblbAm8u2+/BDEKjJ47RUDn9tzwSUhdgaw7YcMeZjY4wUgyygUoTJgvGW5yujRpV1se02KOatdIBm0fnoP+B",
       "note": {
-        "ko": "수련 효과를 키우고 설산을 다듬었습니다",
-        "en": "Stronger early training and a smoother snow pass",
-        "zh": "提升初期修煉效果，並調整雪山難度"
+        "ko": "첫 수련 안내를 더했습니다",
+        "en": "Added a short guide to your first training",
+        "zh": "新增首次修煉引導"
       }
     }
   ]
