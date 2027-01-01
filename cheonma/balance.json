@@ -1,5 +1,7 @@
 {
   "format": 1,
-  "rev": 1,
-  "sets": []
+  "rev": 2,
+  "sets": [
+    { "from": 21, "to": 21, "values": { "regularStrength.ch3": 0.8 } }
+  ]
 }
