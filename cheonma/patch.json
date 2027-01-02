@@ -38,14 +38,14 @@
     },
     {
       "code": 23,
-      "patch": 2,
-      "url": "https://hjsteven96.github.io/cheonma/patches/23-2.zip",
-      "size": 4050309,
-      "signature": "OH4DKLmLggKIdk8q1IlIWfy3TQcnr5V1PgTzqtgOlWbXXPSGdMfqli67/dis/fFlAOWbLtLXCva93oQ2f5NaZ5U5DrgZhh5J8PJ9E57k1TEZsFKldJCAJ9MGOOHxMm9Wd+451Cct3GgI8vYMT1Jnawptgr3dtHh1OjJoVam92hHWKeO67wJnEI9ypZy7sMZVWT9nmQ+zjYeQyJmNVqdgKszFPmWTnkHe54gSzUFW+3GaKq3CXnADT464obS58Rz/DhfMIbJ0+jxMivbyZ8fhW18HSkudfVWh7/JbBeVdMXyvEoQaDUibNfoP8p/gQJJGLIton5smBaBNZH8MoMJ8LISdd9BiBwHSi5T/JA5B55L06ZaeAjI6L5xCYuvYueKK4/joehkugTxJUpMLs3q/jjLTrHWW2H2JOxmG7W1UAWxAaYepWVDkUAp8mqoocBkcSPIb4gihgjRzoSSv1HYfA487pa22hZOQPRRjl39y6woZsjZIEfXLHSzyg/QzRKCV",
+      "patch": 3,
+      "url": "https://hjsteven96.github.io/cheonma/patches/23-3.zip",
+      "size": 4050370,
+      "signature": "ffCP7w4DoXXwggJHjyE8TXKa4ZZYP7ESrLUmI/w+SckkQiL0RMBqMRyQlZskK3wNXjvUhGY2CNqp3iO4YD3QgUzSsiq+BtpUSkT8QSTjCuzoZXL3+XUoee4/4/pwbPwjdtmYX4A2KWJ1pTKSu9vQHY33VbiZU7wSuiuwP4bdiImPXzMui5votyoQOHsNHxodZAgZNo+kLwKISVKQ9CZmFCYqWhjtAismXzdxo3vZ1VNe7IIUBGS2UNxAi7dJ252kzUZkamSZAoiHPkoSqy4zF/DwbWjzU6mbl7o+pBpNroh/4mfu2w67PYS0gWh8553gVz6VD7YbHNUCHZ1qGAQLL193d61EtPFOGyUfsHrQ920nTVllxCKKak7NNT8lR9lhwBhIm8XhfBUt+kLb0jsBhkSxwyKqTuM2BIqnip0sYUrCch7c1NuMaNuUzUvROjzMTNXzt+jhqRf1uPhpXA3NAaNFFypREHoVQhbFwRL2OCcAbPoKaCZUE296sS91kIoO",
       "note": {
-        "ko": "통계 기록을 바로잡았습니다",
-        "en": "Small fixes",
-        "zh": "修正小問題"
+        "ko": "수련 안내를 놓쳐도 다시 보여 드립니다",
+        "en": "The training guide comes back if you missed it",
+        "zh": "錯過的修練指引會再次出現"
       }
     }
   ]
