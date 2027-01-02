@@ -38,14 +38,13 @@
     },
     {
       "code": 23,
-      "patch": 5,
-      "url": "https://hjsteven96.github.io/cheonma/patches/23-5.zip",
-      "size": 4052332,
-      "signature": "B7G5ZbwwHiuSTgztdWtcczsA9yJn5KdNVF9pFpgTqCtQ3T3pJaWHabZi+SDRFSVCw5EaWJGs7TaIux6bu/4r6QqcCkxE0HQMSNmjVEOveRndJc9VOVZV1MM+Ig65xEzhLA9wtowgTN0tXhkq3BpPz5mN9yrYbKF7uQcrWOSBgx8I+aHy4N0927xToc9ZFCtE5gXNwgjwcWAcWd5Zn9tdxOV4B2HgXWxijmkgHc+xCsoMv3atQSrUKrNfRrubkiawcHBOL01VohM35NqnMg0E2/Z0WTrq74rxLMqpj/+aNV2q/eMNoyUibrasDEhorjDg89aFo8SomIEaX4F7DLbK4iARhs2irRXVkHcvdIRMESutiIM+Gr9UlIpZSNeA5s4MSiCewHP7kzZS0l95XZIcNrsyxk0Us6qnZDMWIf3xGUcVDmtTWALrr9vhzxg+HhjRs7RtMN5vOStLf1/KQRzk7hGlV0ZSIpG8Yk+CEjIdb+Yoky4peslNHrHoBRW/+9iM",
+      "patch": 6,
+      "url": "https://hjsteven96.github.io/cheonma/patches/23-6.zip",
+      "size": 4052446,
+      "signature": "LjirzWP74XuKoTxnQK2akIOKUEwqpnqV6nciC77Ws/mTDznd4Xj4LdpCudc+5xTtzbsxPGkBmFaR04B/Q29v38JeJy+Ag58nzPfY9Bfj7eGdDdwcSaRmaxVV/h9p/ZSxHH3SVHKcRUFvlygulH04JJ0iapql3i+rn3A+1xO5NpzNiD3bSs9eXnVoqaUbXCDLN1JIwZ0rsyWNGrZ1il9Rsg04FCY3r6zGWR/KbRceX7yhEBfgMZ2N1LFU3u6rECHFiOvoVa1kgweVRqd+JJ3HS8TvKX1TmIJQ/mM5Rq3PVDTro+RLB2eYYbOHglaefSov83f44cTDanW1tOrMJjpireLXL+cs9CufibQFP9ElxuHWT5CGbeBB8WvQz+CxkZTDUZwGlH3FstvpaCNS0+hKd6jveCNmrpzJWj7Sgzo7WLFfggm+zAFIly0JhFhUYn1voZNEThOSD3ZJ+2divKhiZaXsXRQXcJHFSptMTCv0C3aaM0HcUozF5iRLtTDy1nrG",
       "note": {
-        "ko": "제3장에서 쓰러지면 광고 없이 부활하고 더 강해집니다",
-        "en": "Fall in Chapter 3? Revive free and come back stronger",
-        "zh": "第3章倒下時可免廣告復活，並且變得更強"
+        "ko": "보스는 더 강하게, 일반 적은 약하게 조정했습니다",
+        "en": "Tougher bosses, weaker regular enemies"
       }
     }
   ]
