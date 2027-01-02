@@ -35,6 +35,18 @@
         "en": "Training guide and a smoother snow pass",
         "zh": "新增修煉引導並調整雪山難度"
       }
+    },
+    {
+      "code": 23,
+      "patch": 1,
+      "url": "https://hjsteven96.github.io/cheonma/patches/23-1.zip",
+      "size": 4051061,
+      "signature": "dVmBEL1U9O0zdA0LZEI1pkpcOY112p2mJEE+x8TUQAbU/Egp/jyuSmUuUK+2NVrL1l358iBF+uQ87w0oFaW/suPrnmyy4P+mzLWxXYREUl96Qga+dsuBa1JEuh47EbNl6X1lRg0VzUF6jg/7TmuatZMRXJjGNI2JmGYQW914lhHJwCSb31oG+78lbkKlqnKWWmZOpad4Ou4FHdWnjtPwGpUOa8+CXGjjA5SuwtRE9zKiFCs3aE9JW56WmLoRgx/M9hq7+RXwl63tZ/1lfLs+2I0dmQxLA8rCR0H6myKFqJMLBaxCuzvfBMed+qGf6CJLxHO0X+Lif4M4xGhvTVaLPhpwBuiSBKhyuVXMC5qPOu16cu8lXnTnKyLKq2vlLZD8IAYgWk5K4u2hm9J4xMn6ZRVpDnktGYahhxNWR6jZc4ZjvzYmQ5Ihz9CIiugpkvv2K1+7JFsXrBxc67U1jqS5+i91ndVtRZi6KWg/6PlEwVCCuaTJ5W0zuKS5jEMka0dZ",
+      "note": {
+        "ko": "구매 완료 화면을 고쳤습니다",
+        "en": "Fixed the purchase receipt",
+        "zh": "修正購買完成畫面"
+      }
     }
   ]
 }
