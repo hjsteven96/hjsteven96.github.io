@@ -38,13 +38,14 @@
     },
     {
       "code": 23,
-      "patch": 6,
-      "url": "https://hjsteven96.github.io/cheonma/patches/23-6.zip",
-      "size": 4052446,
-      "signature": "LjirzWP74XuKoTxnQK2akIOKUEwqpnqV6nciC77Ws/mTDznd4Xj4LdpCudc+5xTtzbsxPGkBmFaR04B/Q29v38JeJy+Ag58nzPfY9Bfj7eGdDdwcSaRmaxVV/h9p/ZSxHH3SVHKcRUFvlygulH04JJ0iapql3i+rn3A+1xO5NpzNiD3bSs9eXnVoqaUbXCDLN1JIwZ0rsyWNGrZ1il9Rsg04FCY3r6zGWR/KbRceX7yhEBfgMZ2N1LFU3u6rECHFiOvoVa1kgweVRqd+JJ3HS8TvKX1TmIJQ/mM5Rq3PVDTro+RLB2eYYbOHglaefSov83f44cTDanW1tOrMJjpireLXL+cs9CufibQFP9ElxuHWT5CGbeBB8WvQz+CxkZTDUZwGlH3FstvpaCNS0+hKd6jveCNmrpzJWj7Sgzo7WLFfggm+zAFIly0JhFhUYn1voZNEThOSD3ZJ+2divKhiZaXsXRQXcJHFSptMTCv0C3aaM0HcUozF5iRLtTDy1nrG",
+      "patch": 7,
+      "url": "https://hjsteven96.github.io/cheonma/patches/23-7.zip",
+      "size": 4049096,
+      "signature": "iaf0FH9C1ttrsj56bT50t/aXHvcrS2ZcySrc7uGpCVAZKTBCTKRlUhmcZ4zJjm7XRCaEthg2hnBK/h7RtYSvSl3ZUM9tw8910c/5PPytfxPlQx82KF56wxaWsXx5bvb5MAKZqTC9W0g8EYw7htY721MS6LFLThCvTvzCAIW2WXQLGXjeQ3udJIfFQ3gwHlrz4l4oiCLC46wCja7WBNRGRLYiqhZFCAJmy4jZN96LRhJMcz95RA3jafatLAch+Vhs2g8r2kYd6IjBAf+0t+l5mXR3XnnnyA0qoYvipXabypgetpMDo9dNoDSuQjNNZQKdTPmlwF0lPnpGNlNPb3P0wx01k5xI/mT82wfiokgMqGZKw1vR4mxNwYrsJ1LG6uzgAFEl2uUIa5O3mTkRJgd9AMDtWIvkx5441jKZFdu27atpeTvojlUF4ow5E2TbO8fZPhzkn9mnGEfbFxYjcI4WyIJD/xAym7U6R3A6LtJat2kEsljgAy+y4dX9IE7KUOK4",
       "note": {
-        "ko": "보스는 더 강하게, 일반 적은 약하게 조정했습니다",
-        "en": "Tougher bosses, weaker regular enemies"
+        "ko": "시작이 빨라지고, 첫 카드부터 직접 고릅니다",
+        "en": "A faster start, and your own choice from the first card",
+        "zh": "開場更快，從第一張卡就能自己選"
       }
     }
   ]
