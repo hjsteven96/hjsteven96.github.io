@@ -38,14 +38,14 @@
     },
     {
       "code": 23,
-      "patch": 4,
-      "url": "https://hjsteven96.github.io/cheonma/patches/23-4.zip",
-      "size": 4052215,
-      "signature": "QgX+N5J3ks8YDIXZ1gsFH9VpiWDAPLz8v8cgNgXonSwjMsy1jXyVJczNWCHzWScq8Q6j2RGhebqV/i97LiEItokXQwXFg0bPIs+lz/AZuTeKYNJ7D0+7HWpmk5u5uUWCFpgXsOgjU4plOZuP6Vr1fSAAOclu5PDR1peNHbp5qRCrXpBz/kvtBDp0px39/G5gG2E9sLVA/rlhlSJKJNpnj9bfjscxaNjJ/Ye3CpAP9pgWlU9Z6Z4m6XwTI/at0PiOqFUi54LVAEjvkvOYZkgSy4KWWJQYYrVkq75qYxhidTamdD4wKy73YZgbMrSTDV4FJ/gdJwrpuiwu1m5tUwyKd4QWvcZYy1RCmFR9tWwNdTtZsn9OKpIf+PJ7nSJxI/0LKCCJ1/dFpcoGZRPcRYVd2j620QCzrt307GpBOiKELRZg1ndwbfga8Xc58jp0yrS4imlr7v1t+xW0vWp3OkmS2OQawKFQSRNTbmigdb7fIrxMQNNycNxnIZTS+ZV8Pp1M",
+      "patch": 5,
+      "url": "https://hjsteven96.github.io/cheonma/patches/23-5.zip",
+      "size": 4052332,
+      "signature": "B7G5ZbwwHiuSTgztdWtcczsA9yJn5KdNVF9pFpgTqCtQ3T3pJaWHabZi+SDRFSVCw5EaWJGs7TaIux6bu/4r6QqcCkxE0HQMSNmjVEOveRndJc9VOVZV1MM+Ig65xEzhLA9wtowgTN0tXhkq3BpPz5mN9yrYbKF7uQcrWOSBgx8I+aHy4N0927xToc9ZFCtE5gXNwgjwcWAcWd5Zn9tdxOV4B2HgXWxijmkgHc+xCsoMv3atQSrUKrNfRrubkiawcHBOL01VohM35NqnMg0E2/Z0WTrq74rxLMqpj/+aNV2q/eMNoyUibrasDEhorjDg89aFo8SomIEaX4F7DLbK4iARhs2irRXVkHcvdIRMESutiIM+Gr9UlIpZSNeA5s4MSiCewHP7kzZS0l95XZIcNrsyxk0Us6qnZDMWIf3xGUcVDmtTWALrr9vhzxg+HhjRs7RtMN5vOStLf1/KQRzk7hGlV0ZSIpG8Yk+CEjIdb+Yoky4peslNHrHoBRW/+9iM",
       "note": {
-        "ko": "내일 받을 무기를 미리 보여 줍니다. 출석 보상이 좋아졌습니다",
-        "en": "See tomorrow's weapon today. Better check-in rewards",
-        "zh": "提前看到明天的武器，簽到獎勵更豐富"
+        "ko": "제3장에서 쓰러지면 광고 없이 부활하고 더 강해집니다",
+        "en": "Fall in Chapter 3? Revive free and come back stronger",
+        "zh": "第3章倒下時可免廣告復活，並且變得更強"
       }
     }
   ]
